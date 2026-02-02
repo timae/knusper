@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Eigebroetlerei – Handgemachte Premium-Brote mit langer Teigführung, ohne Zusatzstoffe. Ehrliches Handwerk aus Leidenschaft.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Eigebroetlerei – Handgemachte Premium-Brote">
+  <meta property="og:description" content="Lange Teigführung, keine Zusatzstoffe, pures Handwerk.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_CH">
+
+  <title>Eigebroetlerei – Handgemachte Premium-Brote</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Skip Link -->
+  <a href="#main" class="skip-link">Zum Inhalt springen</a>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="logo" aria-label="Eigebroetlerei – Startseite">
+        <span class="logo__text">Eigebroetlerei</span>
+      </a>
+      <nav class="nav" aria-label="Hauptnavigation">
+        <ul class="nav__list">
+          <li><a href="#brote" class="nav__link">Brote</a></li>
+          <li><a href="#handwerk" class="nav__link">Handwerk</a></li>
+          <li><a href="#kontakt" class="nav__link">Kontakt</a></li>
+          <li><a href="#faq" class="nav__link">FAQ</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobile-nav">
+        <span class="nav-toggle__line"></span>
+        <span class="nav-toggle__line"></span>
+        <span class="nav-toggle__line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+    <nav aria-label="Mobile Navigation">
+      <ul class="mobile-nav__list">
+        <li><a href="#brote" class="mobile-nav__link">Brote</a></li>
+        <li><a href="#handwerk" class="mobile-nav__link">Handwerk</a></li>
+        <li><a href="#kontakt" class="mobile-nav__link">Kontakt</a></li>
+        <li><a href="#faq" class="mobile-nav__link">FAQ</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content reveal">
+          <p class="hero__tagline">Handgemacht. Ehrlich. Gut.</p>
+          <h1 class="hero__title">Brot, wie es<br>sein sollte</h1>
+          <p class="hero__text">Lange Teigführung, ausgewählte Zutaten, keine Zusatzstoffe. Bei uns bekommt der Teig die Zeit, die er braucht – für Geschmack, Bekömmlichkeit und eine Kruste, die singt.</p>
+          <a href="#brote" class="btn btn--primary">Unsere Brote entdecken</a>
+        </div>
+        <div class="hero__image reveal reveal--delay">
+          <img
+            src="images/2212_knusperhäuschen_070_136 _300dpi.jpg"
+            alt="Frisch gebackenes Brot mit goldbrauner Kruste"
+            width="600"
+            height="400"
+            loading="eager"
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Badges -->
+    <section class="trust">
+      <div class="container">
+        <ul class="trust__list reveal">
+          <li class="trust__item">
+            <span class="trust__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M12 6v6l4 2"/>
+              </svg>
+            </span>
+            <span class="trust__label">Lange Teigführung</span>
+            <span class="trust__sublabel">12–48 Stunden</span>
+          </li>
+          <li class="trust__item">
+            <span class="trust__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+              </svg>
+            </span>
+            <span class="trust__label">Ohne Zusatzstoffe</span>
+            <span class="trust__sublabel">Keine Chemie, nie</span>
+          </li>
+          <li class="trust__item">
+            <span class="trust__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </span>
+            <span class="trust__label">Echtes Handwerk</span>
+            <span class="trust__sublabel">Jedes Brot von Hand</span>
+          </li>
+          <li class="trust__item">
+            <span class="trust__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
+              </svg>
+            </span>
+            <span class="trust__label">Mit Leidenschaft</span>
+            <span class="trust__sublabel">Seit über 10 Jahren</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Brote Section -->
+    <section class="breads" id="brote">
+      <div class="container">
+        <header class="section-header reveal">
+          <h2 class="section-title">Unsere Brote</h2>
+          <p class="section-subtitle">Jedes Brot erzählt eine Geschichte. Von Zeit, Geduld und den besten Zutaten.</p>
+        </header>
+
+        <!-- Filter -->
+        <div class="filter reveal" role="group" aria-label="Brote filtern">
+          <button class="filter__btn filter__btn--active" data-filter="all">Alle</button>
+          <button class="filter__btn" data-filter="sourdough">Mit Sauerteig</button>
+          <button class="filter__btn" data-filter="daily">Täglich verfügbar</button>
+          <button class="filter__btn" data-filter="mild">Milde Kruste</button>
+        </div>
+
+        <!-- Bread Grid -->
+        <div class="bread-grid" id="bread-grid" aria-live="polite">
+          <!-- Dynamically populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Handwerk Section -->
+    <section class="craft" id="handwerk">
+      <div class="container">
+        <div class="craft__grid">
+          <div class="craft__content reveal">
+            <h2 class="section-title">Unser Handwerk</h2>
+            <p class="craft__intro">Gutes Brot braucht keine langen Zutatenlisten – es braucht Zeit. Bei uns bekommt jeder Teig die Ruhe, die er verdient.</p>
+
+            <div class="craft__process">
+              <div class="craft__step">
+                <span class="craft__step-number">01</span>
+                <h3 class="craft__step-title">Lange Teigführung</h3>
+                <p class="craft__step-text">Unsere Teige reifen zwischen 12 und 48 Stunden. In dieser Zeit entwickeln sich komplexe Aromen, die Stärke wird aufgeschlossen und das Brot wird bekömmlicher.</p>
+              </div>
+              <div class="craft__step">
+                <span class="craft__step-number">02</span>
+                <h3 class="craft__step-title">Hauseigener Sauerteig</h3>
+                <p class="craft__step-text">Unser Sauerteig wird seit Jahren gehegt und gepflegt. Er ist das Herzstück vieler unserer Brote und sorgt für natürliche Säure, Aroma und Haltbarkeit.</p>
+              </div>
+              <div class="craft__step">
+                <span class="craft__step-number">03</span>
+                <h3 class="craft__step-title">Keine Kompromisse</h3>
+                <p class="craft__step-text">Wir verwenden keine Backmittel, Enzyme oder sonstige Zusatzstoffe. Nur Mehl, Wasser, Salz und Zeit. Mehr braucht es nicht für ehrliches Brot.</p>
+              </div>
+            </div>
+          </div>
+          <div class="craft__image reveal reveal--delay">
+            <img
+              src="images/2212_knusperhäuschen_080_146 _300dpi.jpg"
+              alt="Detailaufnahme einer knusprigen Brotkruste"
+              width="500"
+              height="600"
+              loading="lazy"
+              decoding="async"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontakt Section -->
+    <section class="contact" id="kontakt">
+      <div class="container">
+        <div class="contact__grid">
+          <div class="contact__info reveal">
+            <h2 class="section-title">Besuchen Sie uns</h2>
+            <p class="contact__intro">Kommen Sie vorbei, probieren Sie und lassen Sie sich beraten. Wir freuen uns auf Sie.</p>
+
+            <address class="contact__details">
+              <div class="contact__item">
+                <span class="contact__label">Adresse</span>
+                <span class="contact__value">[BAKERY_ADDRESS]</span>
+              </div>
+              <div class="contact__item">
+                <span class="contact__label">Öffnungszeiten</span>
+                <span class="contact__value">[BAKERY_OPENING_HOURS]</span>
+              </div>
+              <div class="contact__item">
+                <span class="contact__label">Telefon</span>
+                <a href="tel:[BAKERY_PHONE]" class="contact__value contact__link">[BAKERY_PHONE]</a>
+              </div>
+              <div class="contact__item">
+                <span class="contact__label">E-Mail</span>
+                <a href="mailto:[BAKERY_EMAIL]" class="contact__value contact__link">[BAKERY_EMAIL]</a>
+              </div>
+            </address>
+
+            <div class="contact__note">
+              <p><strong>Vorbestellungen</strong> nehmen wir gerne telefonisch oder per WhatsApp entgegen.</p>
+            </div>
+          </div>
+          <div class="contact__map reveal reveal--delay">
+            <!-- Placeholder for map or image -->
+            <div class="contact__map-placeholder">
+              <span>Karte / Bild</span>
+              <p>Hier könnte ein Foto Ihrer Bäckerei oder eine Karte eingefügt werden.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+      <div class="container">
+        <header class="section-header reveal">
+          <h2 class="section-title">Häufige Fragen</h2>
+        </header>
+
+        <div class="faq__list reveal">
+          <details class="faq__item">
+            <summary class="faq__question">Wie lange ist das Brot haltbar?</summary>
+            <div class="faq__answer">
+              <p>Unsere Brote halten sich bei richtiger Lagerung (Brotkasten oder Papiertüte, nicht im Kühlschrank) etwa 4–5 Tage frisch. Sauerteigbrote bleiben sogar noch länger saftig. Alternativ: in Scheiben einfrieren und bei Bedarf aufbacken.</p>
+            </div>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__question">Wie lagere ich Brot am besten?</summary>
+            <div class="faq__answer">
+              <p>Ideal ist ein Brotkasten aus Holz oder Ton. Die Anschnittfläche nach unten stellen, so trocknet das Brot weniger aus. Bitte nicht im Kühlschrank lagern – dort altert Brot schneller.</p>
+            </div>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__question">Welche Allergene sind enthalten?</summary>
+            <div class="faq__answer">
+              <p>Alle unsere Brote enthalten Gluten. Einige Sorten enthalten zusätzlich Schalenfrüchte (Walnüsse) oder Milchprodukte (Butter). Die genauen Allergene finden Sie bei jedem Brot in der Detailansicht.</p>
+            </div>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__question">Kann ich Brot vorbestellen?</summary>
+            <div class="faq__answer">
+              <p>Ja! Rufen Sie uns an oder schreiben Sie uns per WhatsApp. Wir legen Ihr Brot gerne zurück oder backen auf Wunsch auch größere Mengen für Anlässe. Vorbestellungen bitte bis zum Vortag, 16 Uhr.</p>
+            </div>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__question">Sind Ihre Brote vegan?</summary>
+            <div class="faq__answer">
+              <p>Die meisten unserer Brote sind vegan – sie enthalten nur Mehl, Wasser, Salz und Sauerteig. Ausnahmen sind das Kartoffelbrot (enthält Butter) und Spezialbrote, bei denen wir es jeweils angeben.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="logo__text">Eigebroetlerei</span>
+        <p class="footer__tagline">Handgemacht. Ehrlich. Gut.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer Navigation">
+        <a href="#brote">Brote</a>
+        <a href="#handwerk">Handwerk</a>
+        <a href="#kontakt">Kontakt</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <p class="footer__legal">
+        &copy; <span id="current-year"></span> Eigebroetlerei. Alle Rechte vorbehalten.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Bread Detail Modal -->
+  <div class="modal" id="bread-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__content" role="document">
+      <button class="modal__close" aria-label="Schließen" data-close-modal>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+      <div class="modal__body">
+        <div class="modal__image">
+          <img id="modal-image" src="" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="modal__info">
+          <h2 class="modal__title" id="modal-title"></h2>
+          <p class="modal__description" id="modal-description"></p>
+
+          <div class="modal__meta">
+            <div class="modal__meta-item">
+              <span class="modal__meta-label">Gewicht</span>
+              <span class="modal__meta-value" id="modal-weight"></span>
+            </div>
+            <div class="modal__meta-item">
+              <span class="modal__meta-label">Kruste</span>
+              <span class="modal__meta-value" id="modal-crust"></span>
+            </div>
+            <div class="modal__meta-item">
+              <span class="modal__meta-label">Teigführung</span>
+              <span class="modal__meta-value" id="modal-fermentation"></span>
+            </div>
+            <div class="modal__meta-item">
+              <span class="modal__meta-label">Verfügbarkeit</span>
+              <span class="modal__meta-value" id="modal-availability"></span>
+            </div>
+          </div>
+
+          <div class="modal__section">
+            <h3 class="modal__section-title">Zutaten</h3>
+            <p class="modal__ingredients" id="modal-ingredients"></p>
+          </div>
+
+          <div class="modal__section">
+            <h3 class="modal__section-title">Passt zu</h3>
+            <div class="modal__tags" id="modal-bestwith"></div>
+          </div>
+
+          <div class="modal__section" id="modal-allergens-section">
+            <h3 class="modal__section-title">Allergene</h3>
+            <p class="modal__allergens" id="modal-allergens"></p>
+          </div>
+
+          <div class="modal__badges">
+            <span class="badge badge--sourdough" id="modal-sourdough" hidden>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M8 12l3 3 5-6"/>
+              </svg>
+              Mit Sauerteig
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
